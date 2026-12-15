@@ -1,0 +1,11 @@
+﻿Libellé;Groupe;Organisation;Année;Type;Nature;Compta;Montant HT (k€)
+Architecture cible SI;DSI;archi;2027;build technique;presta;capex;240
+Urbanisation applicative;DSI;archi;2027;build métier;masse salariale (ms);opex;160
+Portail clients;DSI;dev;2027;build métier;presta;capex;780
+Modernisation CI/CD;DSI;dev;2027;build technique;saas;opex;120
+Supervision production;DSI;exploit;2027;run machineries;licences;opex;300
+Renouvellement serveurs;DSI;exploit;2027;epa;hardware (hw);capex;450
+Support outils métiers;externe;métier;2027;mqa;presta;opex;210
+Services utilisateurs;externe;CA;2027;run machineries;saas;opex;190
+Évolutions métier;externe;métier;2027;build métier;masse salariale (ms);capex;260
+Entretien plateforme;DSI;exploit;2027;mqa;presta;opex;110

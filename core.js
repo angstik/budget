@@ -1,0 +1,5 @@
+export function distribute(value,n){if(!Number.isSafeInteger(value)||!Number.isInteger(n)||n<1)throw Error('Valeur entière requise');let s=Math.sign(value),v=Math.abs(value),q=Math.floor(v/n),r=v%n;return Array.from({length:n},(_,i)=>s*(q+(i<r?1:0)));}
+export function months(value){return distribute(value,2).flatMap(s=>distribute(s,2).flatMap(q=>distribute(q,3)));}
+export function splitAmount(total,values){if(!Number.isSafeInteger(total)||values.some(x=>!Number.isSafeInteger(x)))throw Error('Montants entiers requis');let remain=total-values.reduce((a,b)=>a+b,0);if(total>=0&&(values.some(x=>x<0)||remain<0)||total<0&&(values.some(x=>x>0)||remain>0))throw Error('La répartition dépasse le montant initial');return remain;}
+export function transfer(amount,from,to){if(!Number.isSafeInteger(amount)||amount<=0||!from||!to||from===to)throw Error('Choisissez deux organisations distinctes et un montant entier positif');return [-amount,amount]}
+export function exactTotal(rows,rate){return Math.round(rows.reduce((a,b)=>a+b,0)*rate)}
